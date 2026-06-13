@@ -1,0 +1,192 @@
+.hosp-card {
+  background: #fff;
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-lg);
+  padding: 1.1rem 1.25rem;
+  border-left: 4px solid var(--gray-200);
+  transition: box-shadow 0.15s;
+}
+
+.hosp-card:hover { box-shadow: var(--shadow-md); }
+.hosp-card.avail { border-left-color: var(--green); }
+.hosp-card.low   { border-left-color: var(--amber); }
+.hosp-card.none  { border-left-color: var(--gray-200); opacity: 0.8; }
+
+.hosp-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 10px;
+}
+
+.hosp-main { flex: 1; }
+
+.hosp-name {
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--gray-900);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 3px;
+}
+
+.verified-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--green);
+  flex-shrink: 0;
+}
+
+.hosp-address {
+  font-size: 13px;
+  color: var(--gray-500);
+  margin-bottom: 5px;
+}
+
+.hosp-meta {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--gray-500);
+}
+
+.stars { color: #e8a000; font-size: 12px; }
+.rating-num { color: var(--gray-700); margin-left: 3px; }
+.dot-sep { color: var(--gray-300); }
+.hosp-hours { color: var(--green); font-weight: 500; }
+.updated { color: var(--gray-400); }
+
+.hosp-status {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.status-badge {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+}
+
+.status-avail { background: var(--green-pale); color: #1a5c38; border: 1px solid var(--green-border); }
+.status-low   { background: var(--amber-pale); color: #7a420d; border: 1px solid var(--amber-border); }
+.status-none  { background: var(--gray-100); color: var(--gray-500); border: 1px solid var(--gray-200); }
+
+.hosp-blood-type {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--red);
+  background: var(--red-pale);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid var(--red-border);
+}
+
+.blood-availability {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.avail-tag {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: var(--radius-sm);
+}
+
+.avail-available { background: var(--green-pale); color: #1a5c38; border: 1px solid var(--green-border); }
+.avail-low       { background: var(--amber-pale); color: #7a420d; border: 1px solid var(--amber-border); }
+.avail-tag.highlight { box-shadow: 0 0 0 2px var(--red); }
+
+.hosp-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.h-btn {
+  padding: 7px 14px;
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  font-weight: 500;
+  border: 1px solid var(--gray-200);
+  background: var(--gray-50);
+  color: var(--gray-700);
+  text-decoration: none;
+  transition: all 0.15s;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.h-btn:hover { background: var(--gray-100); border-color: var(--gray-300); }
+
+.h-btn-primary {
+  background: var(--red-pale);
+  border-color: var(--red-border);
+  color: var(--red);
+  font-weight: 600;
+}
+
+.h-btn-primary:hover { background: var(--red); color: #fff; }
+
+.all-types {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--gray-100);
+}
+
+.all-types-title {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--gray-500);
+  margin-bottom: 10px;
+}
+
+.all-types-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+}
+
+.type-row {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--gray-100);
+  background: var(--gray-50);
+}
+
+.type-avail { background: var(--green-pale); border-color: var(--green-border); }
+.type-low   { background: var(--amber-pale); border-color: var(--amber-border); }
+.type-none  { opacity: 0.5; }
+
+.type-highlight { box-shadow: 0 0 0 2px var(--red); }
+
+.type-name { font-weight: 700; font-size: 14px; }
+.type-status { font-size: 11px; color: var(--gray-500); margin-top: 2px; }
+
+@media (max-width: 600px) {
+  .all-types-grid { grid-template-columns: repeat(2, 1fr); }
+  .hosp-blood-type { width: 36px; height: 36px; font-size: 16px; }
+}

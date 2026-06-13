@@ -1,0 +1,128 @@
+.donor-card {
+  background: #fff;
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-lg);
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: box-shadow 0.15s;
+}
+
+.donor-card:hover { box-shadow: var(--shadow-md); }
+.donor-busy { opacity: 0.65; }
+
+.donor-avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--red-pale);
+  border: 1.5px solid var(--red-border);
+  color: var(--red);
+  font-weight: 700;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  flex-shrink: 0;
+  font-family: var(--font-display);
+}
+
+.donor-verified {
+  position: absolute;
+  bottom: -3px;
+  right: -3px;
+  width: 17px;
+  height: 17px;
+  background: var(--green);
+  color: #fff;
+  border-radius: 50%;
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid #fff;
+}
+
+.donor-info { flex: 1; }
+
+.donor-name {
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--gray-900);
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 4px;
+}
+
+.exact-badge {
+  font-size: 11px;
+  background: var(--red-pale);
+  color: var(--red);
+  border: 1px solid var(--red-border);
+  border-radius: var(--radius-sm);
+  padding: 2px 7px;
+  font-weight: 600;
+}
+
+.busy-badge {
+  font-size: 11px;
+  background: var(--gray-100);
+  color: var(--gray-500);
+  border-radius: var(--radius-sm);
+  padding: 2px 7px;
+  font-weight: 500;
+}
+
+.donor-meta {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  color: var(--gray-500);
+  flex-wrap: wrap;
+}
+
+.blood-pill {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+  background: var(--red-pale);
+  color: var(--red);
+  border-radius: var(--radius-sm);
+  padding: 1px 7px;
+}
+
+.donor-action { flex-shrink: 0; }
+
+.request-btn {
+  padding: 8px 16px;
+  background: var(--red);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.request-btn:hover:not(:disabled) { background: var(--red-light); }
+
+.request-btn.requested {
+  background: var(--green);
+  cursor: default;
+}
+
+.unavail-label {
+  font-size: 13px;
+  color: var(--gray-400);
+  font-style: italic;
+}
+
+@media (max-width: 600px) {
+  .donor-card { flex-wrap: wrap; }
+  .donor-action { width: 100%; }
+  .request-btn { width: 100%; text-align: center; }
+}
